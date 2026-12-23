@@ -36,7 +36,7 @@ Total: **66,051** lines of code across **150** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,395 · **Forks**: 302 · **Open issues**: 94 · **Contributors**: 38
+- **Stars**: 3,396 · **Forks**: 302 · **Open issues**: 94 · **Contributors**: 38
 
 ## Totals (cumulative)
 
@@ -46,12 +46,12 @@ Total: **66,051** lines of code across **150** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 0 | 3 | 0 | 2 | 0 |
-| last60d | 2026-10-23 | 1 | 4 | 6 | 0 | 3 | 3 |
-| 90d | 2026-09-23 | 2 | 8 | 7 | 1 | 5 | 9 |
-| last180d | 2026-06-25 | 25 | 69 | 19 | 12 | 19 | 72 |
-| 360d | 2025-12-27 | 100 | 317 | 22 | 69 | 25 | 399 |
-| last720d | 2025-01-01 | 100 | 317 | 22 | 69 | 25 | 406 |
+| 30d | 2026-11-23 | 1 | 0 | 3 | 0 | 2 | 0 |
+| last60d | 2026-10-24 | 1 | 4 | 6 | 0 | 3 | 3 |
+| 90d | 2026-09-24 | 2 | 8 | 7 | 1 | 5 | 9 |
+| last180d | 2026-06-26 | 25 | 68 | 19 | 12 | 19 | 72 |
+| 360d | 2025-12-28 | 100 | 317 | 22 | 69 | 25 | 399 |
+| last720d | 2025-01-02 | 100 | 317 | 22 | 69 | 25 | 406 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for claude-tap lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:20:09Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T07:16:43Z._
