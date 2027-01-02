@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.1.147"
   latestRelease: "v0.1.147"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:55:04Z
+  collectedAt: 2027-01-02T07:34:52Z
 timeline:
   created: 2026-02-15
   lastCommit: 2026-11-25
@@ -31,7 +31,7 @@ language:
 totalBytes: 3112069
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
     openPR: 5
@@ -39,7 +39,7 @@ recent:
     openIssue: 2
     commit: 0
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 1
     mergedPR: 2
     openPR: 7
@@ -47,7 +47,7 @@ recent:
     openIssue: 2
     commit: 3
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 2
     mergedPR: 8
     openPR: 8
@@ -55,7 +55,7 @@ recent:
     openIssue: 4
     commit: 9
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 21
     mergedPR: 62
     openPR: 21
@@ -63,7 +63,7 @@ recent:
     openIssue: 16
     commit: 68
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 100
     mergedPR: 317
     openPR: 24
@@ -71,7 +71,7 @@ recent:
     openIssue: 25
     commit: 399
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 100
     mergedPR: 317
     openPR: 24
@@ -87,7 +87,7 @@ total:
   commit: 406
 ---
 path: /home/runner/.x-repo/github.com/liaohch3/claude-tap
-collectedAt: 2027-01-01T07:55:10Z
+collectedAt: 2027-01-02T07:34:58Z
 loc:
   Python:
     code: 55912
